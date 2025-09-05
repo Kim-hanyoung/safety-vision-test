@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic==2.*
+pillow
+torch
+torchvision
+onnxruntime ; platform_system != "Windows"
+onnxruntime-gpu ; extra == "gpu"
+ultralytics==8.3.30
